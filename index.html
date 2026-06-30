@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0908" />
+
+  <!-- Favicon / tab icon (logo) -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png" />
+
+  <title>سوار الذهب | معرض الذهب والمجوهرات الفاخرة</title>
+  <meta name="description" content="سوار الذهب — معرض متخصص في الذهب والمجوهرات الفاخرة، بأعيرة معتمدة وتصاميم حصرية وأصالة مضمونة وخدمة تليق بك." />
+  <meta name="author" content="Sewar Al Dhahab" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="سوار الذهب" />
+  <meta property="og:title" content="سوار الذهب | معرض الذهب والمجوهرات الفاخرة" />
+  <meta property="og:description" content="معرض متخصص في الذهب والمجوهرات الفاخرة، بأعيرة معتمدة وتصاميم حصرية وأصالة مضمونة." />
+  <meta property="og:image" content="assets/Hero Exterior.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="سوار الذهب | معرض الذهب والمجوهرات الفاخرة" />
+  <meta name="twitter:description" content="معرض متخصص في الذهب والمجوهرات الفاخرة." />
+  <meta name="twitter:image" content="assets/Hero Exterior.png" />
+
+  <!-- Preload critical assets -->
+  <link rel="preload" as="image" href="assets/sewar-logo-ivory.png" />
+  <link rel="preload" as="image" href="assets/sewar-logo-primary.png" />
+  <link rel="preload" as="image" href="assets/Hero Exterior.png" />
+  <link rel="preload" as="video" href="assets/sewar_vid.mp4" type="video/mp4" />
+
+  <!-- Fonts: elegant Arabic typography (graceful fallback to system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@200;300;400;500;700;800&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====================== LOADING SCREEN (quick) ====================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="loader__logo" width="200" />
+      <div class="loader__bar"><span class="loader__bar-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- ====================== NAVBAR ====================== -->
+  <header class="nav" id="nav">
+    <div class="nav__wrap">
+      <a href="#home" class="nav__brand" aria-label="سوار الذهب - الرئيسية">
+        <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="nav__logo" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="القائمة الرئيسية">
+        <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="nav__menu-logo" width="150" />
+        <a href="#home" class="nav__link is-active">الرئيسية</a>
+        <a href="#about" class="nav__link">عن المعرض</a>
+        <a href="#journey" class="nav__link">التجربة</a>
+        <a href="#highlights" class="nav__link">المميزات</a>
+        <a href="#gallery" class="nav__link">المعرض</a>
+        <a href="#location" class="nav__link">الموقع</a>
+        <a href="#contact" class="nav__link">تواصل معنا</a>
+        <a href="https://wa.me/966550000000" target="_blank" rel="noopener" class="btn btn--gold nav__menu-wa">تواصل واتساب</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="https://wa.me/966550000000" class="btn btn--gold btn--sm nav__wa" target="_blank" rel="noopener">تواصل واتساب</a>
+        <button class="nav__burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile menu dimming scrim -->
+  <div class="nav__scrim" id="navScrim" aria-hidden="true"></div>
+
+  <main>
+    <!-- ====================== HERO ====================== -->
+    <section class="hero" id="home">
+      <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/Hero Exterior.png" id="heroVideo">
+        <source src="assets/sewar_vid.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__fallback" aria-hidden="true"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content">
+        <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="hero__logo reveal reveal--scale" width="230" />
+        <p class="eyebrow reveal">معرض الذهب والمجوهرات</p>
+        <h1 class="hero__title reveal">أناقة من ذهب<br><span class="gold-text">تليق بحضورك</span></h1>
+        <p class="hero__text reveal">في سوار الذهب نقدّم تشكيلات راقية من الذهب والمجوهرات، بأعيرة معتمدة وتصاميم تجمع بين الأصالة والعصرية، وخدمة شخصية تليق بك.</p>
+
+        <div class="hero__actions reveal">
+          <a href="#gallery" class="btn btn--gold">استكشف التشكيلات</a>
+          <a href="#contact" class="btn btn--outline">احجز موعدك</a>
+          <a href="https://wa.me/966550000000" target="_blank" rel="noopener" class="btn btn--ghost">تواصل واتساب</a>
+        </div>
+
+        <div class="hero__stats" id="stats" data-stagger>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="25" data-prefix="+">0</span>
+            <span class="stat__label">سنة من الخبرة</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="12000" data-prefix="+">0</span>
+            <span class="stat__label">عميل سعيد</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="500" data-prefix="+">0</span>
+            <span class="stat__label">تصميم حصري</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat__num" data-count="100" data-suffix="%">0</span>
+            <span class="stat__label">أصالة مضمونة</span>
+          </div>
+        </div>
+        <p class="hero__note reveal">أعيرة معتمدة · شهادات ضمان رسمية · خدمة تفصيل حسب الطلب</p>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ====================== ABOUT / STORY ====================== -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal reveal--scale">
+          <img src="assets/Main Entrance.png" alt="مدخل معرض سوار الذهب" loading="lazy" />
+          <div class="about__media-frame" aria-hidden="true"></div>
+        </div>
+        <div class="about__body">
+          <span class="label reveal">عن المعرض</span>
+          <h2 class="section__title reveal">أكثر من مجرد مجوهرات<br><span class="gold-text">إرث من الثقة والأصالة</span></h2>
+          <p class="section__text reveal">في سوار الذهب نختار لك كل قطعة بعناية، من الذهب عيار ٢١ و٢٤ إلى الألماس والأحجار الكريمة. خبرة طويلة، أصالة مضمونة، وتصاميم تجمع بين عراقة الصياغة ولمسة العصر.</p>
+          <ul class="about__list" data-stagger>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> ذهب وألماس بأعيرة معتمدة</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> تصاميم حصرية وعصرية</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> أصالة وجودة مضمونة</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> خدمة تفصيل حسب الطلب</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== IN-STORE EXPERIENCE ====================== -->
+    <section class="journey section" id="journey">
+      <div class="container">
+        <header class="section__head">
+          <span class="label reveal">تجربتك معنا</span>
+          <h2 class="section__title center reveal">تجربتك داخل <span class="gold-text">سوار الذهب</span></h2>
+          <p class="section__text center reveal">من لحظة وصولك وحتى اختيار قطعتك المفضلة، تجربة شراء راقية مصممة لتشعرك بالخصوصية والاهتمام.</p>
+        </header>
+      </div>
+
+      <div class="journey__track" id="journeyTrack">
+        <div class="journey__progress" aria-hidden="true"><span class="journey__progress-fill" id="journeyProgress"></span></div>
+
+        <div class="container">
+          <!-- Step 01 -->
+          <article class="jstep">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Hero Exterior.png" alt="واجهة معرض سوار الذهب" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">01</span>
+              <h3 class="jstep__title reveal">الوصول إلى المعرض</h3>
+              <p class="jstep__text reveal">واجهة أنيقة تستقبلك بحضور بصري دافئ يعكس قيمة ما بالداخل.</p>
+            </div>
+          </article>
+
+          <!-- Step 02 -->
+          <article class="jstep jstep--flip">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Main Entrance.png" alt="مدخل معرض سوار الذهب" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">02</span>
+              <h3 class="jstep__title reveal">المدخل</h3>
+              <p class="jstep__text reveal">مدخل يأخذك من زحام المدينة إلى عالم هادئ من الذهب والأناقة.</p>
+            </div>
+          </article>
+
+          <!-- Step 03 -->
+          <article class="jstep">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Interior Gold Souq.png" alt="صالة العرض الداخلية" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">03</span>
+              <h3 class="jstep__title reveal">صالة العرض</h3>
+              <p class="jstep__text reveal">تشكيلات الذهب معروضة بإضاءة دافئة تبرز بريقها وتفاصيلها الدقيقة.</p>
+            </div>
+          </article>
+
+          <!-- Step 04 -->
+          <article class="jstep jstep--flip">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Jewelry Boutique Facade.png" alt="واجهات عرض المجوهرات" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">04</span>
+              <h3 class="jstep__title reveal">واجهات المجوهرات</h3>
+              <p class="jstep__text reveal">تصاميم مرتبة بعناية في واجهات راقية تسهّل عليك المقارنة والاختيار.</p>
+            </div>
+          </article>
+
+          <!-- Step 05 -->
+          <article class="jstep">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Jewelry Close-up.png" alt="تفاصيل قطع الذهب عن قرب" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">05</span>
+              <h3 class="jstep__title reveal">تفاصيل القطع</h3>
+              <p class="jstep__text reveal">قِطع مصنوعة بدقة عالية، تتألق عن قرب وتروي قصة من الإتقان.</p>
+            </div>
+          </article>
+
+          <!-- Step 06 -->
+          <article class="jstep jstep--flip">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/VIP Consultation Room.png" alt="غرفة الاستشارة الخاصة" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">06</span>
+              <h3 class="jstep__title reveal">غرفة الاستشارة الخاصة</h3>
+              <p class="jstep__text reveal">لاختيار قطعتك أو تصميمها حسب رغبتك، في خصوصية وراحة تامة.</p>
+            </div>
+          </article>
+
+          <!-- Step 07 -->
+          <article class="jstep">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Outdoor Lounge.png" alt="ركن الضيافة والاستراحة" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">07</span>
+              <h3 class="jstep__title reveal">ركن الضيافة</h3>
+              <p class="jstep__text reveal">استرخِ واستمتع بضيافة دافئة تجعل تجربة الشراء أكثر متعة.</p>
+            </div>
+          </article>
+
+          <!-- Step 08 -->
+          <article class="jstep jstep--flip">
+            <div class="jstep__media reveal reveal--scale">
+              <img src="assets/Aerial Masterplan.png" alt="نظرة عامة على المعرض" loading="lazy" />
+            </div>
+            <div class="jstep__body">
+              <span class="jstep__num reveal">08</span>
+              <h3 class="jstep__title reveal">كل ما تبحث عنه في مكان واحد</h3>
+              <p class="jstep__text reveal">مساحة واسعة تجمع تشكيلات الذهب والمجوهرات والخدمات تحت سقف واحد.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== HIGHLIGHTS ====================== -->
+    <section class="highlights section" id="highlights">
+      <div class="container">
+        <header class="section__head">
+          <span class="label reveal">لماذا نحن</span>
+          <h2 class="section__title center reveal">لماذا تختار <span class="gold-text">سوار الذهب؟</span></h2>
+        </header>
+
+        <div class="hl-grid" data-stagger>
+          <article class="hl-card reveal"><span class="hl-card__icon">◆</span><h3>ذهب بأعيرة معتمدة</h3><p>عيار ٢١ و٢٤ بجودة موثقة وأصالة مضمونة.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">❖</span><h3>ألماس ومجوهرات فاخرة</h3><p>أحجار كريمة مختارة بعناية وذوق رفيع.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">✦</span><h3>تصاميم حصرية وعصرية</h3><p>تشكيلات تتجدد باستمرار لتناسب كل المناسبات.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">✎</span><h3>تفصيل حسب الطلب</h3><p>نصمّم لك قطعتك الخاصة كما تتخيّلها تمامًا.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">❉</span><h3>أصالة وجودة مضمونة</h3><p>كل قطعة تأتيك بشهادة ضمان رسمية.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">⚖</span><h3>أسعار عادلة وشفافة</h3><p>تسعير واضح يعتمد على الوزن والعيار اليومي.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">↺</span><h3>تقييم واستبدال</h3><p>خدمة إعادة شراء وتقييم لقطعك القديمة.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">♛</span><h3>فريق خبير ومتخصص</h3><p>استشارة صادقة تساعدك على الاختيار الأنسب.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">◉</span><h3>خصوصية في الاختيار</h3><p>أجواء هادئة وغرفة استشارة خاصة عند الطلب.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">❀</span><h3>تغليف فاخر للهدايا</h3><p>لمسة أخيرة تجعل هديتك لا تُنسى.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">⌖</span><h3>موقع حيوي وسهل الوصول</h3><p>قرب من الطرق الرئيسية مع مواقف منظمة.</p></article>
+          <article class="hl-card reveal"><span class="hl-card__icon">✧</span><h3>خبرة تمتد لسنوات</h3><p>ثقة عملائنا هي أثمن ما نملك.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== VALUE OF GOLD ====================== -->
+    <section class="invest section" id="value">
+      <div class="container invest__grid">
+        <div class="invest__copy">
+          <span class="label reveal">قيمة تدوم</span>
+          <h2 class="section__title reveal">الذهب… جمال يدوم <span class="gold-text">وقيمة لا تفقد بريقها</span></h2>
+          <p class="section__text reveal">عندما تختار الذهب من سوار الذهب، تحصل على قطعة تجمع بين الجمال والقيمة، تبقى معك وتزداد بريقًا مع مرور الوقت.</p>
+          <a href="#contact" class="btn btn--gold reveal">تواصل معنا</a>
+        </div>
+        <div class="invest__cards" data-stagger>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠١</span><h3>قيمة تحتفظ ببريقها</h3></div>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠٢</span><h3>تشكيلات متنوعة</h3></div>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠٣</span><h3>أعيرة معتمدة</h3></div>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠٤</span><h3>خدمة إعادة الشراء</h3></div>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠٥</span><h3>تصاميم خالدة</h3></div>
+          <div class="invest__card reveal"><span class="invest__card-mark">٠٦</span><h3>ضمان الأصالة</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== COMPARISON ====================== -->
+    <section class="compare section" id="compare">
+      <div class="container">
+        <header class="section__head">
+          <span class="label reveal">الفرق واضح</span>
+          <h2 class="section__title center reveal">لماذا الشراء من سوار الذهب <span class="gold-text">مختلف؟</span></h2>
+        </header>
+
+        <div class="compare__table reveal" role="table" aria-label="مقارنة بين المحل التقليدي وسوار الذهب">
+          <div class="compare__row compare__row--head" role="row">
+            <span role="columnheader">العنصر</span>
+            <span role="columnheader">المحل التقليدي</span>
+            <span role="columnheader" class="compare__brand">سوار الذهب</span>
+          </div>
+          <div class="compare__row" role="row">
+            <span role="cell" class="compare__key">تجربة الشراء</span>
+            <span role="cell" class="compare__old">مزدحمة وغير مريحة</span>
+            <span role="cell" class="compare__new">هادئة، راقية، وخاصة</span>
+          </div>
+          <div class="compare__row" role="row">
+            <span role="cell" class="compare__key">جودة الذهب</span>
+            <span role="cell" class="compare__old">غير مضمونة دائمًا</span>
+            <span role="cell" class="compare__new">أعيرة معتمدة وأصالة موثقة</span>
+          </div>
+          <div class="compare__row" role="row">
+            <span role="cell" class="compare__key">التصاميم</span>
+            <span role="cell" class="compare__old">محدودة ومكررة</span>
+            <span role="cell" class="compare__new">تشكيلات حصرية ومتجددة</span>
+          </div>
+          <div class="compare__row" role="row">
+            <span role="cell" class="compare__key">الثقة والضمان</span>
+            <span role="cell" class="compare__old">تختلف من محل لآخر</span>
+            <span role="cell" class="compare__new">شهادات ضمان رسمية</span>
+          </div>
+          <div class="compare__row" role="row">
+            <span role="cell" class="compare__key">الخدمة</span>
+            <span role="cell" class="compare__old">سريعة وعابرة</span>
+            <span role="cell" class="compare__new">استشارة وتفصيل حسب رغبتك</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== GALLERY ====================== -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <header class="section__head">
+          <span class="label reveal">المعرض</span>
+          <h2 class="section__title center reveal">لمحات من <span class="gold-text">سوار الذهب</span></h2>
+        </header>
+
+        <div class="gallery__grid" id="galleryGrid" data-stagger>
+          <figure class="gcell gcell--tall reveal" data-src="assets/Hero Exterior.png" data-title="واجهة المعرض">
+            <img src="assets/Hero Exterior.png" alt="واجهة معرض سوار الذهب" loading="lazy" />
+            <figcaption><span>واجهة المعرض</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Main Entrance.png" data-title="المدخل">
+            <img src="assets/Main Entrance.png" alt="مدخل المعرض" loading="lazy" />
+            <figcaption><span>المدخل</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Interior Gold Souq.png" data-title="صالة العرض">
+            <img src="assets/Interior Gold Souq.png" alt="صالة العرض الداخلية" loading="lazy" />
+            <figcaption><span>صالة العرض</span></figcaption>
+          </figure>
+          <figure class="gcell gcell--wide reveal" data-src="assets/Jewelry Boutique Facade.png" data-title="واجهة المجوهرات">
+            <img src="assets/Jewelry Boutique Facade.png" alt="واجهة عرض المجوهرات" loading="lazy" />
+            <figcaption><span>واجهة المجوهرات</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Jewelry Close-up.png" data-title="تفاصيل المجوهرات">
+            <img src="assets/Jewelry Close-up.png" alt="تفاصيل المجوهرات عن قرب" loading="lazy" />
+            <figcaption><span>تفاصيل المجوهرات</span></figcaption>
+          </figure>
+          <figure class="gcell gcell--tall reveal" data-src="assets/VIP Consultation Room.png" data-title="غرفة الاستشارة">
+            <img src="assets/VIP Consultation Room.png" alt="غرفة الاستشارة الخاصة" loading="lazy" />
+            <figcaption><span>غرفة الاستشارة</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Outdoor Lounge.png" data-title="ركن الضيافة">
+            <img src="assets/Outdoor Lounge.png" alt="ركن الضيافة" loading="lazy" />
+            <figcaption><span>ركن الضيافة</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Night Exterior.png" data-title="المعرض ليلاً">
+            <img src="assets/Night Exterior.png" alt="المعرض ليلاً" loading="lazy" />
+            <figcaption><span>المعرض ليلاً</span></figcaption>
+          </figure>
+          <figure class="gcell gcell--wide reveal" data-src="assets/Aerial Masterplan.png" data-title="نظرة عامة">
+            <img src="assets/Aerial Masterplan.png" alt="نظرة عامة على المعرض" loading="lazy" />
+            <figcaption><span>نظرة عامة</span></figcaption>
+          </figure>
+          <figure class="gcell reveal" data-src="assets/Lifestyle Shopping Scene.png" data-title="أجواء التسوق">
+            <img src="assets/Lifestyle Shopping Scene.png" alt="أجواء التسوق في سوار الذهب" loading="lazy" />
+            <figcaption><span>أجواء التسوق</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== NIGHT ====================== -->
+    <section class="night" id="night">
+      <div class="night__bg" data-parallax-bg style="background-image:url('assets/Night Exterior.png')"></div>
+      <div class="night__overlay"></div>
+      <div class="container night__content">
+        <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="night__logo reveal reveal--scale" width="150" />
+        <h2 class="night__title reveal">سوار الذهب… <span class="gold-text">يتألق حتى المساء</span></h2>
+        <p class="night__text reveal">نستقبلك في أجواء مسائية دافئة وآمنة، حيث يلتقي بريق الذهب بهدوء التجربة وراحة الاختيار.</p>
+        <a href="#contact" class="btn btn--gold reveal">احجز موعدك المسائي</a>
+      </div>
+    </section>
+
+    <!-- ====================== LIFESTYLE ====================== -->
+    <section class="life section" id="lifestyle">
+      <div class="container life__grid">
+        <div class="life__media reveal reveal--scale">
+          <img src="assets/Lifestyle Shopping Scene.png" alt="تجربة التسوق والضيافة في سوار الذهب" loading="lazy" />
+        </div>
+        <div class="life__body">
+          <span class="label reveal">تجربة شراء</span>
+          <h2 class="section__title reveal">تجربة <span class="gold-text">تليق بك</span></h2>
+          <p class="section__text reveal">عند سوار الذهب، الشراء ليس مجرد معاملة. الاستشارة، الضيافة، والاهتمام بالتفاصيل تجعل كل زيارة تجربة مميزة.</p>
+          <div class="life__cards" data-stagger>
+            <div class="life__card reveal"><span class="life__card-icon">✦</span><h3>تسوّق</h3><p>تشكيلات راقية بين يديك.</p></div>
+            <div class="life__card reveal"><span class="life__card-icon">☕</span><h3>ضيافة</h3><p>لحظات راحة في أجواء أنيقة.</p></div>
+            <div class="life__card reveal"><span class="life__card-icon">♛</span><h3>استشارة خاصة</h3><p>خبير يساعدك على الاختيار الأمثل.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== LOCATION ====================== -->
+    <section class="loc section" id="location">
+      <div class="container loc__grid">
+        <div class="loc__body">
+          <span class="label reveal">الموقع</span>
+          <h2 class="section__title reveal">موقع حيوي <span class="gold-text">وسهل الوصول</span></h2>
+          <p class="section__text reveal">يقع معرض سوار الذهب ضمن نطاق حيوي يسهل الوصول إليه من الطرق الرئيسية والمناطق التجارية، مع مواقف منظمة تخدم زوارنا.</p>
+          <ul class="loc__features" data-stagger>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> قرب من الطرق الرئيسية</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> مواقف منظمة</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> مدخل واضح وسهل</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> حركة مشاة مريحة</li>
+          </ul>
+        </div>
+
+        <div class="loc__map reveal reveal--scale" role="img" aria-label="خريطة توضيحية لموقع سوار الذهب في الرياض">
+          <div class="loc__map-grid" aria-hidden="true"></div>
+          <div class="loc__map-roads" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="loc__pin">
+            <span class="loc__pin-dot"></span>
+            <span class="loc__pin-pulse"></span>
+            <span class="loc__pin-label">الرياض، المملكة العربية السعودية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CONTACT ====================== -->
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__intro">
+          <span class="label reveal">تواصل معنا</span>
+          <h2 class="section__title reveal">تواصل مع <span class="gold-text">سوار الذهب</span></h2>
+          <p class="section__text reveal">فريقنا جاهز لمساعدتك في اختيار قطعتك المفضلة أو تصميمها خصيصًا لك.</p>
+
+          <ul class="contact__info" data-stagger>
+            <li class="reveal"><span class="contact__info-icon" aria-hidden="true">✆</span><div><span class="contact__info-k">واتساب</span><a href="https://wa.me/966550000000" target="_blank" rel="noopener" dir="ltr">+966 55 000 0000</a></div></li>
+            <li class="reveal"><span class="contact__info-icon" aria-hidden="true">✉</span><div><span class="contact__info-k">البريد الإلكتروني</span><a href="mailto:info@sewar-gold.com" dir="ltr">info@sewar-gold.com</a></div></li>
+            <li class="reveal"><span class="contact__info-icon" aria-hidden="true">⌖</span><div><span class="contact__info-k">الموقع</span><span dir="rtl">الرياض، المملكة العربية السعودية</span></div></li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="اكتب اسمك" />
+          </div>
+          <div class="field">
+            <label for="phone">رقم الجوال</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="05xxxxxxxx" />
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="example@mail.com" />
+          </div>
+          <div class="field">
+            <label for="type">نوع الطلب</label>
+            <select id="type" name="type">
+              <option value="استفسار عام">استفسار عام</option>
+              <option value="طلب شراء">طلب شراء</option>
+              <option value="تصميم وتفصيل خاص">تصميم وتفصيل خاص</option>
+              <option value="زيارة المعرض">زيارة المعرض</option>
+              <option value="تقييم أو استبدال">تقييم أو استبدال</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا"></textarea>
+          </div>
+          <div class="field field--full">
+            <button type="submit" class="btn btn--gold btn--block">إرسال الطلب</button>
+          </div>
+          <p class="contact__success" id="formSuccess" role="status" aria-live="polite" hidden>
+            تم استلام طلبك بنجاح، سيتواصل معك فريق سوار الذهب قريبًا.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid" data-stagger>
+      <div class="footer__brand reveal">
+        <img src="assets/sewar-logo-ivory.png" alt="شعار سوار الذهب" class="footer__logo" width="160" />
+        <p>سوار الذهب — وجهتك للذهب والمجوهرات الفاخرة، بأصالة وجودة وخدمة تليق بك.</p>
+      </div>
+
+      <div class="footer__col reveal">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#about">عن المعرض</a></li>
+          <li><a href="#journey">التجربة</a></li>
+          <li><a href="#highlights">المميزات</a></li>
+          <li><a href="#gallery">المعرض</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col reveal">
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="https://wa.me/966550000000" target="_blank" rel="noopener" dir="ltr">+966 55 000 0000</a></li>
+          <li><a href="mailto:info@sewar-gold.com" dir="ltr">info@sewar-gold.com</a></li>
+          <li>الرياض، المملكة العربية السعودية</li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__legal reveal">
+        <h4>ملاحظة</h4>
+        <p>نحرص على تقديم ذهب ومجوهرات بأعيرة معتمدة وأصالة مضمونة. للاستفسار عن الأسعار والتشكيلات، تواصل معنا مباشرة.</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> سوار الذهب — جميع الحقوق محفوظة.</span>
+    </div>
+  </footer>
+
+  <!-- ====================== FLOATING WHATSAPP ====================== -->
+  <a href="https://wa.me/966550000000" class="wa-float" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+    <span class="wa-float__icon" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.9 1 1-4.7-.3-.5c-1-1.6-1.5-3.4-1.5-5.3C4.3 9.5 9.5 4.3 16 4.3S27.7 9.5 27.7 16 22.5 27.8 16 27.8zm6.5-8.4c-.4-.2-2.1-1-2.4-1.2-.3-.1-.6-.2-.8.2-.2.4-.9 1.2-1.1 1.4-.2.2-.4.2-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.7l-1-2.4c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.4z"/></svg>
+    </span>
+    <span class="wa-float__text">تواصل الآن</span>
+  </a>
+
+  <!-- ====================== BACK TO TOP ====================== -->
+  <button class="totop" id="toTop" aria-label="العودة إلى الأعلى">↑</button>
+
+  <!-- ====================== LIGHTBOX ====================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="معرض الصور">
+    <button class="lightbox__close" id="lbClose" aria-label="إغلاق">✕</button>
+    <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="السابق">‹</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lbImg" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="التالي">›</button>
+  </div>
+
+  <!-- mouse-follow golden glow (desktop) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
